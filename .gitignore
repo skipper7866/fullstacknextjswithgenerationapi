@@ -39,3 +39,23 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Generated files (should be generated on install/build)
+/src/generated/
+/openapi.yaml
+/openapi.json
+
+# Database migration files (should be generated per environment)
+/src/drizzle/
+/drizzle.config.ts
+
+# Local development files
+/.env.local
+/.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
